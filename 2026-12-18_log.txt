@@ -1,0 +1,18 @@
+2026-12-18 09:51:47.622   3.6.4.2   I   2   LifeCycle   进程：com.jideos.jnotes.overseas.google onCreate
+2026-12-18 09:51:47.706   3.6.4.2   I   2   MMkvSPUtils   mmkv init
+2026-12-18 09:51:47.757   3.6.4.2   I   2   MMkvSPUtils   user_info:false
+2026-12-18 09:51:47.757   3.6.4.2   I   2   MMkvSPUtils   IS_FIRST_PRIVACY:true
+2026-12-18 09:51:47.757   3.6.4.2   I   2   MMkvSPUtils   userToken:false
+2026-12-18 09:51:48.092   3.6.4.2   I   164   DirtyStrokeHandler   Thread:164,脏笔记数量：0
+2026-12-18 09:51:48.098   3.6.4.2   I   168   DirtyStrokeHandler   Thread:168未导入完笔记处理完
+2026-12-18 09:51:48.109   3.6.4.2   I   164   StorageUtils   getReflectRootInPath：kotlin.Unit
+2026-12-18 09:51:48.110   3.6.4.2   I   164   StorageUtils   反射获取失败，走遍历查询
+2026-12-18 09:51:48.116   3.6.4.2   I   164   StorageUtils   getExternalFilesDirs：/storage/emulated/0/Android/data/com.jideos.jnotes.overseas.google/files
+2026-12-18 09:51:48.124   3.6.4.2   I   164   DirtyStrokeHandler   Thread:164脏笔记处理完
+2026-12-18 09:51:48.192   3.6.4.2   I   2   DbBackup   数据库周期备份已调度: workId=05bdc621-921c-4162-b750-5222e930f055
+2026-12-18 09:51:48.398   3.6.4.2   I   202   DbBackup   BackZipWorker 开始: runAttemptCount=0, workId=9451bc17-deba-4591-8588-eda5d084d87d, thread=Thread[pool-8-thread-1,5,main]
+2026-12-18 09:51:48.399   3.6.4.2   I   202   DbBackup   开始数据库备份: dbName=jnotes-db
+2026-12-18 09:51:48.479   3.6.4.2   I   202   DbBackup   数据库备份完成: file=2026-12-18-09-51-48.zip, size=49494
+2026-12-18 09:51:48.482   3.6.4.2   I   202   DbBackup   BackZipWorker 结束: result=COMPLETED, workId=9451bc17-deba-4591-8588-eda5d084d87d
+2026-12-18 09:51:49.215   3.6.4.2   I   199   PDF   pdf初始化成功version：9.0.0.1127
+2026-12-18 09:51:49.810   3.6.4.2   W   2   JCloudDiag   diag_v=1 event=sync_decision trigger=network_recovery outcome=skipped reason=switch_off mode=jcloud masterEnabled=false jcloudEnabled=false syncEnabled=false autoEnabled=false login=false networkPolicy=wifi pendingCount=0 recyclePending=false busy=false hostAvailable=false
